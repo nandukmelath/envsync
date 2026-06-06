@@ -1,0 +1,9 @@
+# Normalise line endings: store LF in the repo for all text files.
+* text=auto eol=lf
+
+# A CRLF in a shebang line breaks the CLI on macOS/Linux, so pin these to LF.
+*.js   text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+bin/*  text eol=lf

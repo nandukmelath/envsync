@@ -1,0 +1,47 @@
+{
+  "name": "envsync",
+  "version": "1.0.0",
+  "description": "Keep your .env.example in sync with .env. A zero-dependency CLI that catches missing or undocumented environment variables before they break your build.",
+  "keywords": [
+    "env",
+    "dotenv",
+    ".env",
+    "env-example",
+    "environment-variables",
+    "config",
+    "validation",
+    "cli",
+    "ci",
+    "12-factor",
+    "devtools",
+    "developer-tools"
+  ],
+  "bin": {
+    "envsync": "bin/envsync.js"
+  },
+  "main": "src/index.js",
+  "type": "commonjs",
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "envsync": "node bin/envsync.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nandukmelath/envsync.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nandukmelath/envsync/issues"
+  },
+  "homepage": "https://github.com/nandukmelath/envsync#readme",
+  "author": "Nandu Kannan Melath",
+  "license": "MIT"
+}
